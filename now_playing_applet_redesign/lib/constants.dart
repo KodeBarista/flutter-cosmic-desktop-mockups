@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 // actual accents
 const kCompColor = Color(0xFF2E343B);

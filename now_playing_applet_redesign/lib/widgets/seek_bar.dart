@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../comp/comp_slider.dart';
 import '../data/media_info.dart';

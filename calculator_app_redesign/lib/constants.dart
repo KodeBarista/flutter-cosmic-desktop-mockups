@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const kCompColor = Color(0xFF2E343B);
 const kAccentColor = Color(0xFFD3DDF5);

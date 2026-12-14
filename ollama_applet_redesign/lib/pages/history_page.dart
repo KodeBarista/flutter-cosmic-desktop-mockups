@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:ollama_applet_redesign/widgets/accent_button.dart';
 import 'package:ollama_applet_redesign/widgets/history_item.dart';
 

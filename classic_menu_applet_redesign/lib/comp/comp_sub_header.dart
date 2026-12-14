@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CompSubHeader extends StatelessWidget {
   const CompSubHeader({super.key, required this.title});

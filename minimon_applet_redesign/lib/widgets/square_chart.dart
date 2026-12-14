@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SquareChart extends StatelessWidget {
   const SquareChart({super.key, required this.color, this.value = 50});

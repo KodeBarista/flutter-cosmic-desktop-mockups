@@ -1,5 +1,5 @@
 import '../pages/bookmarks_page.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../comp/comp_draw_svg.dart';
 import '../constants.dart';

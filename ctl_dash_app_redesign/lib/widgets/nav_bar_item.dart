@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class NavBarItem extends StatelessWidget {
   const NavBarItem({super.key, required this.child,  this.isActive=false});

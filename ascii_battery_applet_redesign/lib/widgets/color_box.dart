@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ColorBox extends StatelessWidget {
   const ColorBox({super.key, required this.color, this.size = 30});
