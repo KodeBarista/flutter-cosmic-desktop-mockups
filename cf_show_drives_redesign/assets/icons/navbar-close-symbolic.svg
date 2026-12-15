@@ -1,0 +1,10 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="stroke0_3277_252" fill="white">
+<path d="M1 3C1 2.44772 1.44772 2 2 2H14C14.5523 2 15 2.44772 15 3V13C15 13.5523 14.5523 14 14 14H2C1.44772 14 1 13.5523 1 13V3Z"/>
+</mask>
+<rect x="1" y="2" width="14" height="12" rx="1" stroke-width="4" stroke="#232323" mask="url(#stroke0_3277_252)"/>
+<rect x="6" y="2" width="2" height="12" fill="#232323"/>
+<rect x="4" y="5" width="1" height="1" fill="#232323"/>
+<rect x="4" y="7" width="1" height="1" fill="#232323"/>
+<rect x="4" y="9" width="1" height="1" fill="#232323"/>
+</svg>
